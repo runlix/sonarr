@@ -1,13 +1,13 @@
 {
   "image": "ghcr.io/runlix/sonarr",
   "version": "4.0.20.3014",
-  "sha": "3b8948de01e447f790b40c2a7bf806d1b7d7b58c",
-  "short_sha": "3b8948d",
-  "published_at": "2026-12-19T06:17:55Z",
+  "sha": "f068fa61f456f35f73938967e50bd4a32c77128a",
+  "short_sha": "f068fa6",
+  "published_at": "2026-12-19T14:29:20Z",
   "manifests": [
     {
       "tag": "4.0.17.2952-debug",
-      "digest": "sha256:968b92e58c69665a2537f826cbf59b02306f0fe1218867a5beaf5811f6b03192",
+      "digest": "sha256:a9f1567a4b81c236787497792ed7a6c5ab460aceaf150330ac347394830cb260",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -15,7 +15,7 @@
     },
     {
       "tag": "4.0.17.2952-stable",
-      "digest": "sha256:3ac996bacd186affafcbc2cc3249cf7d4d184a21bd662a6b0e15da8ff185f5e7",
+      "digest": "sha256:20165dcd8f73fcefb496d6f71df3987242986fee1729e8ab83cc74245cdd289c",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
